@@ -1,6 +1,6 @@
 # OmniFire plugin for Claude
 
-![OmniFire](assets/icon.png)
+![OmniFire](.claude-plugin/icon.png)
 
 OmniFire is a social media management platform for creators, businesses and agencies. This plugin connects Claude to your OmniFire workspace, so you can draft, preview, schedule and publish posts, then follow up on comments, messages, reviews and results, all from the conversation.
 

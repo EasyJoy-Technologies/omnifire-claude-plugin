@@ -12,7 +12,7 @@
   "repository": "https://github.com/EasyJoy-Technologies/omnifire-claude-plugin",
   "license": "MIT",
   "keywords": ["social media", "scheduling", "publishing", "content calendar", "inbox", "reviews", "analytics", "marketing"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.omnifire.app/features/ai-connections/",
   "supportUrl": "https://www.omnifire.app/features/ai-connections/#support",
   "privacyPolicyUrl": "https://omnifire.app/privacy",
