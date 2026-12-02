@@ -24,6 +24,12 @@ claude plugin install omnifire --marketplace EasyJoy-Technologies/omnifire-claud
 
 Then run `/mcp`, select **omnifire** and sign in with your OmniFire account. Claude acts only as you, within your workspace role, approval workflow and plan. Workspace owners and admins choose which actions AI agents may take and can disconnect an agent at any time.
 
+## Data and network destinations
+
+- All requests go to the OmniFire MCP server at `https://mcp.omnifire.app/mcp`.
+- When you upload a local file through Claude Code (`create_media_upload`), the file bytes are sent directly to OmniFire's media storage (Cloudflare R2, `*.r2.cloudflarestorage.com`) using a short-lived signed URL that the MCP server returns. No other service receives data from this plugin.
+- Drafts, media, replies and profile changes you make through Claude are stored in your OmniFire workspace until you delete them. See the privacy policy below.
+
 ## Requirements
 
 - An OmniFire account and workspace (https://www.omnifire.app).
