@@ -1,0 +1,15 @@
+{
+  "name": "omnifire",
+  "description": "OmniFire plugins for Claude Code",
+  "owner": {
+    "name": "NiceMatrix Technologies Inc.",
+    "email": "support@nicematrix.ca"
+  },
+  "plugins": [
+    {
+      "name": "omnifire",
+      "source": "./",
+      "description": "Draft, schedule and publish social media posts, reply to comments and reviews, and track results."
+    }
+  ]
+}
